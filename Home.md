@@ -1,0 +1,1 @@
+Please visit [MochiWiki.com](http://www.mochiwiki.com/w/index.php/Main_Page) for the official Mochimo Wiki page
